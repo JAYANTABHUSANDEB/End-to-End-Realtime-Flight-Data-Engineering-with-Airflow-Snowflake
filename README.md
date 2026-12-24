@@ -17,10 +17,11 @@ Airflow orchestrates the four tasks and passes file paths between them through X
 
 The upstream documentation describes rankings by country, average velocity comparisons, counts of countries represented, and historical flight activity trends. The `total_flights` field counts aircraft-state rows within a snapshot. Summing it over several windows counts observations and can include the same aircraft more than once. Origin country comes from the aircraft state record and describes the country associated with the aircraft identifier.
 
-## Reference implementation
+## Source and setup
 
-The original pipeline scripts, Docker Compose configuration, and example Snowflake SQL are maintained in the upstream repository by **data-guru0**. This repository provides a project overview of that implementation. [Upstream source at the reviewed commit](https://github.com/data-guru0/AIRFLOW-SNOWFLAKE-PROJECT/tree/2b457b58712fbebddc722aaee87ebeab688bdf93)
+The original pipeline scripts, Docker Compose configuration, and example Snowflake SQL are maintained in the upstream repository by **data-guru0**. This repository includes the supplied pipeline files and an overview of the implementation. [Upstream source at the reviewed commit](https://github.com/data-guru0/AIRFLOW-SNOWFLAKE-PROJECT/tree/2b457b58712fbebddc722aaee87ebeab688bdf93)
 
+- [Repository setup notes](DOCUMENTATION.md)
 - [Airflow DAG](https://github.com/data-guru0/AIRFLOW-SNOWFLAKE-PROJECT/tree/2b457b58712fbebddc722aaee87ebeab688bdf93/dags/flight-pipeline.py)
 - [Setup notes and reporting queries](https://github.com/data-guru0/AIRFLOW-SNOWFLAKE-PROJECT/tree/2b457b58712fbebddc722aaee87ebeab688bdf93/DOCUMENTATION.md)
 - [OpenSky REST API documentation](https://openskynetwork.github.io/opensky-api/rest.html)
